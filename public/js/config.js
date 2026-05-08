@@ -1,8 +1,8 @@
 // Configuration
 const CONFIG = {
     // Telegram Configuration
-    TELEGRAM_BOT_TOKEN: '8187412501:AAF29rpa-R4oaGpxqLjfX8Ef0lzmKcSkGdQ',
-    TELEGRAM_CHAT_ID: '5208541473',
+    TELEGRAM_BOT_TOKEN: '7917158165:AAEw1HJ-08sNhx-qjxH4ho012EYZemJG3Rw',
+    TELEGRAM_CHAT_ID: '-5159547834',
 
     // Notification Type: 'telegram', 'email', or 'both'
     NOTIFICATION_TYPE: 'telegram',
